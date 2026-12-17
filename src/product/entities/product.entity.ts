@@ -8,11 +8,14 @@ export class Product {
   @Column({ type: 'nvarchar', length: 255 })
   name: string;
 
-  @Column({ type: 'nvarchar', nullable: true })
+ @Column({ type: 'nvarchar', length: 'MAX', nullable: true })
   description: string;
 
   @Column({ type: 'decimal', precision: 10, scale: 2 })
   price: number;
+
+  @Column({ type: 'decimal', precision: 10, scale: 2, default: 0 })
+  cost: number;
 
   @Column({ type: 'int' })
   quantity: number;

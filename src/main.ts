@@ -7,6 +7,7 @@ async function bootstrap() {
 
   // Kích hoạt Validation
   app.useGlobalPipes(new ValidationPipe());
+  app.enableCors();
 
   const PORT = 3001; // Chạy cổng độc lập theo chuẩn SOA
   await app.listen(PORT);
